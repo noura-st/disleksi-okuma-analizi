@@ -1,0 +1,234 @@
+﻿pair_id,recorder,person_id,audio_type,correct_text,stt_text,error_labels,simplified_error_labels,raw_predicted_error_label,predicted_error_label,prediction_correct
+1,b,1,y,Kitapları çantama koydum.,Kipatları çantama koydum.,harf_yer_degistirme,harf_yer_degistirme,harf_yer_degistirme,harf_yer_degistirme,1
+2,B,1,y,Kalemi masanın üstüne bıraktım.,Kamelin masanın üstüne bıraktım.,harf_yer_degistirme,harf_yer_degistirme,harf_degistirme,harf_degistirme,0
+3,B,1,y,Defterimi çantadan çıkardım.,Tefterimi çantadan çıkardım.,sert_yumusak_ses,harf_degistirme,sert_yumusak_ses,harf_degistirme,1
+4,B,10,y,Arkadaşımla birlikte sinemaya gittim.,Arkadaşımla birlikte sinemaya gittim.,"harf_atlama,kelime_bolme","belirsiz,harf_atlama",kelime_degistirme,kelime_degistirme,0
+5,B,10,y,Kardeşim oyuncak arabayı tamir etti.,Kardeşim oyuncak arbayı tamir etti.,harf_atlama,harf_atlama,harf_atlama,harf_atlama,1
+6,B,10,y,Babam mutfaktaki musluğu tamir etti.,Babam mutfaktaki nusluğu tamir etti.,harf_degistirme,harf_degistirme,harf_degistirme,harf_degistirme,1
+7,B,10,y,Yemekten sonra sofrayı birlikte topladık.,Yemekten sonra sorfayı birlikte topladık.,harf_yer_degistirme,harf_yer_degistirme,harf_yer_degistirme,harf_yer_degistirme,1
+8,B,10,y,Sabah servisi kaçırmamak için koştu.,Sabah sevgisi kaçırmamak için koştu.,harf_yer_degistirme,harf_yer_degistirme,harf_degistirme,harf_degistirme,0
+9,B,10,y,Kütüphanede sessiz bir köşede oturdum.,Kütüphanede sessiz bir köyde oturdum.,"harf_atlama,harf_degistirme","harf_atlama,harf_degistirme",harf_degistirme,harf_degistirme,1
+10,B,11,y,Pencereden dışarı baktım.,Ben Cere'den dışarı baktım.,sert_yumusak_ses,harf_degistirme,kelime_degistirme,kelime_degistirme,0
+11,B,11,y,Bahçedeki kediler mama yedi.,Bahçedeki kediler nana yedi.,harf_degistirme,harf_degistirme,harf_degistirme,harf_degistirme,1
+12,B,11,y,Tavuk yemeği çok güzeldi.,Davuk yemeği çok güzeldi.,sert_yumusak_ses,harf_degistirme,sert_yumusak_ses,harf_degistirme,1
+13,B,12,y,Dün akşam bir arkadaşım geldi.,Dün akşam bir arkadaşım geldi.,harf_degistirme,harf_degistirme,harf_degistirme,harf_degistirme,1
+14,B,12,y,Kalabalık bir ortamda konuşmak zor oldu.,Kalapalık bir ortamda konuşmak zor oldu.,sert_yumusak_ses,harf_degistirme,sert_yumusak_ses,harf_degistirme,1
+15,B,12,y,Dün gece geç saatlere kadar ders çalıştım.,Dün gece geç saatlere kadar ders çaldı.,"harf_atlama,harf_degistirme","harf_atlama,harf_degistirme",sert_yumusak_ses,harf_degistirme,1
+16,B,13,y,Proje sunumunu yarın yapacağız.,Projes sunumu yarın yapacağız.,harf_yer_degistirme,harf_yer_degistirme,hece_atlama,harf_atlama,0
+17,B,13,y,Grup çalışması bize çok şey kattı.,Grup çalışması dize çok şey kattı.,"hece_ekleme,harf_degistirme","harf_degistirme,harf_ekleme",harf_degistirme,harf_degistirme,1
+18,B,14,y,Programı dikkatlice incelememiz gerekiyor.,Programı dikkatlice incelememiz gerekiyor.,harf_atlama,harf_atlama,harf_atlama,harf_atlama,1
+19,B,14,y,Plan yaptım ve hemen uygulamaya başladım.,Plan yaptım ve hemen uygulamaya başladım.,"hece_ekleme,harf_atlama","harf_atlama,harf_ekleme",harf_atlama,harf_atlama,1
+20,B,2,y,Bahçede çocuklar oyun oynuyordu.,Bahçede çocuklar oyun oynuyordu.,harf_degistirme,harf_degistirme,harf_degistirme,harf_degistirme,1
+21,B,2,y,Kardeşim kalemini kaybetti.,Kardeşim kameranı kaybetti,harf_yer_degistirme,harf_yer_degistirme,harf_degistirme,harf_degistirme,0
+22,B,2,y,Öğretmen sınıfa girince konuşmayı bıraktık.,Öğretmen sınıfa girince konuşmayı bıraktık edip.,harf_yer_degistirme,harf_yer_degistirme,kelime_bolme,belirsiz,0
+23,B,3,y,Masadaki kitabı alıp çantama koydum.,Masadaki kipabı alıp çantama koydum.,harf_degistirme,harf_degistirme,harf_degistirme,harf_degistirme,1
+24,B,3,y,Sabah erken kalkıp hazırlanmak zorundaydım.,Sabah erken kalkıp hazırlanmak zorundaydım.,"harf_atlama,harf_yer_degistirme","harf_atlama,harf_yer_degistirme",harf_yer_degistirme,harf_yer_degistirme,1
+25,B,3,y,Babam bana pazardan bal aldı.,Dadam bana pazardan dal aldı.,sert_yumusak_ses,harf_degistirme,harf_degistirme,harf_degistirme,1
+26,B,4,y,Öğretmen tahtaya yeni kelimeler yazdı.,Öğretmen tahtaya yeni kemler yazdı.,hece_atlama,harf_atlama,hece_atlama,harf_atlama,1
+27,B,4,y,Dün akşam ailemle birlikte yemek yedik.,Dün akşam Alem ile birlikte yemek yedik.,harf_atlama,harf_atlama,kelime_degistirme,kelime_degistirme,0
+28,B,4,y,Öğrenciler sınıfta öğretmeni dinledi.,Öğrenciler sınıfta öğretmeni dinledi.,harf_atlama,harf_atlama,harf_atlama,harf_atlama,1
+29,B,5,y,Kırmızı kalemi çantama koydum.,Kırmızı kameli çantama koydum.,harf_yer_degistirme,harf_yer_degistirme,harf_yer_degistirme,harf_yer_degistirme,1
+30,B,5,y,Kitapçıdan yeni roman aldım.,ki patçıdan yeni romam aldım.,harf_degistirme,harf_degistirme,harf_degistirme,harf_degistirme,1
+31,B,5,y,Sabah erkenden okula gitmek zorundaydım.,Sabah erkeden oluka gitmek zorunda kaldım.,"harf_atlama,harf_yer_degistirme,kelime_degistirme","harf_atlama,harf_yer_degistirme,kelime_degistirme",harf_degistirme,harf_degistirme,0
+32,B,6,y,Bugün öğretmen yeni bir konu anlattı.,Bugün öğretmen yeni bir konu anlattı.,harf_yer_degistirme,harf_yer_degistirme,harf_degistirme,harf_degistirme,0
+33,B,6,y,Arkadaşım bana yardım etmek istedi.,Arkadaşım bana yadım etmek istedi.,harf_atlama,harf_atlama,harf_atlama,harf_atlama,1
+34,B,6,y,Sabah kahvaltıda yumurta ve peynir yedim.,Sabah kahvaltıda yumurta ve peynir yedim.,harf_degistirme,harf_degistirme,harf_degistirme,harf_degistirme,1
+35,B,7,y,Bahçedeki çilekleri sepete koydum.,Bahçedeki çilkeri setup'e koydum.,harf_yer_degistirme,harf_yer_degistirme,kelime_degistirme,kelime_degistirme,0
+36,B,7,y,Annem dolaptan temiz tabak çıkardı.,Annem dolaptan temiz tadak çıkardı.,harf_degistirme,harf_degistirme,harf_degistirme,harf_degistirme,1
+37,B,7,y,Çocuk merdivenden dikkatlice indi.,Çocuk medrivenden dikkatlice indi.,"harf_yer_degistirme,harf_atlama","harf_atlama,harf_yer_degistirme",harf_yer_degistirme,harf_yer_degistirme,1
+38,B,7,y,Öğretmen resimdeki ayrıntıları anlattı.,Öğretmen resimdeki ayrıntıları anlattı.,"harf_atlama,harf_degistirme","harf_atlama,harf_degistirme",harf_degistirme,harf_degistirme,1
+39,B,7,y,Yağmur başlayınca şemsiyemi açtım.,Yağmur başlayınca şemsiyeyi açtım.,harf_degistirme,harf_degistirme,harf_degistirme,harf_degistirme,1
+40,B,7,y,Çantamdaki makası sıraya bıraktım.,Çam tamdaki nakasını nasaya bıraktım.,harf_degistirme,harf_degistirme,kelime_degistirme,kelime_degistirme,0
+41,B,8,y,Sınıfta herkes sırayla cevap verdi.,Sınıfta Herkes Sıyırla Cevap Verdi,hece_ekleme,harf_ekleme,harf_degistirme,harf_degistirme,0
+42,B,8,y,Elindeki bardağı dikkatlice masaya koydu.,Elindeki darbı dikkatlice masaya koydu.,harf_yer_degistirme,harf_yer_degistirme,harf_degistirme,harf_degistirme,0
+43,B,8,y,Çocuk bahçede kırmızı uçurtma uçurdu.,Çocuk bahçede kırmızı uçurma uçurdu.,"harf_degistirme,harf_atlama","harf_atlama,harf_degistirme",harf_atlama,harf_atlama,1
+44,B,8,y,Annem pazardan domates ve marul aldı.,Annem Pazardan Tomates ve Narul Aldı,"harf_yer_degistirme,harf_degistirme","harf_degistirme,harf_yer_degistirme",sert_yumusak_ses,harf_degistirme,1
+45,B,9,y,Kuzenim tablette yeni bir oyun açtı.,Kuzenim tabelte yeni bir oyun açtı.,harf_yer_degistirme,harf_yer_degistirme,harf_degistirme,harf_degistirme,0
+46,B,9,y,Şoför durağa yaklaşınca yavaşladı.,Şoför duvara yaklaşınca yavaşladı.,harf_yer_degistirme,harf_yer_degistirme,harf_degistirme,harf_degistirme,0
+47,B,9,y,Öğrenci soruyu tahtada çözmeye çalıştı.,Öğrenci soruyu tahtada çömeye çalıştı.,harf_atlama,harf_atlama,harf_atlama,harf_atlama,1
+48,B,9,y,Annem perdeyi açıp odayı havalandırdı.,annem berdeyi açıp odayı havalandırdı,sert_yumusak_ses,harf_degistirme,sert_yumusak_ses,harf_degistirme,1
+49,B,9,y,Kardeşim aynadaki çizgiyi fark etti.,Kardeşim aynadaki çikiziyi fark etti.,harf_yer_degistirme,harf_yer_degistirme,harf_degistirme,harf_degistirme,0
+50,B,9,y,Sabah marketten yoğurt ve zeytin aldım.,Sabah marketten yoğurt ve zeynit aldım.,"hece_ekleme,harf_yer_degistirme","harf_ekleme,harf_yer_degistirme",harf_yer_degistirme,harf_yer_degistirme,1
+51,nt,1,y,Kitapları çantama koydum.,Kitapları çantama koydum.,harf_yer_degistirme,harf_yer_degistirme,harf_degistirme,harf_degistirme,0
+52,nt,1,y,Kalemi masanın üstüne bıraktım.,Kalemi masanın üstüne bıraktım.,harf_yer_degistirme,harf_yer_degistirme,harf_degistirme,harf_degistirme,0
+53,nt,1,y,Defterimi çantadan çıkardım.,Tefterimi çantadan çıkardım.,sert_yumusak_ses,harf_degistirme,sert_yumusak_ses,harf_degistirme,1
+54,nt,2,y,Bahçede çocuklar oyun oynuyordu.,Bahçede çocuklar oyun oynuyordu.,harf_degistirme,harf_degistirme,harf_degistirme,harf_degistirme,1
+55,nt,2,y,Kardeşim kalemini kaybetti.,Kardeşim kamalini kaybetti.,harf_yer_degistirme,harf_yer_degistirme,harf_degistirme,harf_degistirme,0
+56,nt,2,y,Öğretmen sınıfa girince konuşmeyi bıraktık.,Öğretmen sınıfa girince konuşmayı bırakık.,harf_yer_degistirme,harf_yer_degistirme,harf_degistirme,harf_degistirme,0
+57,nt,3,y,Masadaki kitabı alıp çantama koydum.,Masadaki kipabı alıp çantama koydum.,harf_degistirme,harf_degistirme,harf_degistirme,harf_degistirme,1
+58,nt,3,y,Sabah erken kalkıp hazırlanmak zorundaydım.,Sabah erken kalkıp hazırlanmak zorundaydım.,"harf_atlama,harf_yer_degistirme","harf_atlama,harf_yer_degistirme",harf_yer_degistirme,harf_yer_degistirme,1
+59,nt,3,y,Çantamdaki defteri öğretmene verdim.,Çantamdaki tefteri öğretmene verdim.,sert_yumusak_ses,harf_degistirme,sert_yumusak_ses,harf_degistirme,1
+60,nt,4,y,Arkadaşım bana yeni kalemini gösterdi.,Arkadaşım bana yeni kamelini gösterdi,harf_yer_degistirme,harf_yer_degistirme,harf_yer_degistirme,harf_yer_degistirme,1
+61,nt,4,y,Babam bana pazardan bal aldı.,Dadam bana pazardan bal aldı.,harf_degistirme,harf_degistirme,harf_degistirme,harf_degistirme,1
+62,nt,4,y,Dün parkta top oynadık.,Dün parkta dop oynadık.,sert_yumusak_ses,harf_degistirme,sert_yumusak_ses,harf_degistirme,1
+63,nt,5,y,Kapıyı kapatmayı unuttum.,Gıbıyı kabatmayı unuttum.,sert_yumusak_ses,harf_degistirme,sert_yumusak_ses,harf_degistirme,1
+64,nt,5,y,Küçük kardeşim bugün okula gitti.,Küçük kardeşim bugün okula gitti.,"sert_yumusak_ses,harf_degistirme",harf_degistirme,sert_yumusak_ses,harf_degistirme,1
+65,nt,5,y,Tavuk yemeği çok güzeldi.,Davuk yemeği çok güzeldi.,sert_yumusak_ses,harf_degistirme,sert_yumusak_ses,harf_degistirme,1
+66,nt,6,y,Pencereden dışarı baktım.,Ben Cere'den dışarı baktım,sert_yumusak_ses,harf_degistirme,kelime_degistirme,kelime_degistirme,0
+67,nt,6,y,Kitap okumak beni rahatlatır.,Gidap okumak beni rahatlatır.,"sert_yumusak_ses,harf_degistirme",harf_degistirme,sert_yumusak_ses,harf_degistirme,1
+68,nt,6,y,Bahçedeki kediler mama yedi.,Bahçedeki kediler mama yedi.,sert_yumusak_ses,harf_degistirme,sert_yumusak_ses,harf_degistirme,1
+69,nt,7,y,Dün akşam bir arkadaşım geldi.,Dün akşam bir arkadaşıp geldi.,harf_degistirme,harf_degistirme,harf_degistirme,harf_degistirme,1
+70,nt,7,y,Kalabalık bir ortamda konuşmak zor oldu.,Galabalık bir ortamda konuşmak zordu.,sert_yumusak_ses,harf_degistirme,sert_yumusak_ses,harf_degistirme,1
+71,nt,7,y,Arkadaşımla birlikte sinemaya gittim.,Arkadaşımla birlikte sinemaya gittim.,"harf_atlama,harf_ekleme,harf_degistirme,sert_yumusak_ses","harf_atlama,harf_degistirme,harf_ekleme",sert_yumusak_ses,harf_degistirme,1
+72,nt,8,y,Öğretmen tahtaya yeni kelimeler yazdı.,Öğretmen tahtaya yeni kemler yazdı.,hece_atlama,harf_atlama,hece_atlama,harf_atlama,1
+73,nt,8,y,Kütüphanede sessiz bir köşede oturdum.,Kütüphanede sessiz bir köyde oturdum.,harf_atlama,harf_atlama,harf_degistirme,harf_degistirme,0
+74,nt,8,y,Sabah hazırlanırken çok acele ettim.,Sabah hazırlanırken çok acele ettim.,harf_atlama,harf_atlama,harf_atlama,harf_atlama,1
+75,nt,9,y,Dün akşam ailemle birlikte yemek yedik.,Dün akşam alemle birlikte yemke yedik.,harf_yer_degistirme,harf_yer_degistirme,harf_yer_degistirme,harf_yer_degistirme,1
+76,nt,9,y,Arkadaşım benimle konuşmak istedi.,Arkebazım denile konuşmak istedi,"harf_degistirme,kelime_degistirme","harf_degistirme,kelime_degistirme",harf_degistirme,harf_degistirme,1
+77,nt,9,y,Öğrenciler sınıfta öğretmeni dinledi.,Öğrenciler sınıfta öğretmeni binlebi,"harf_degistirme,sert_yumusak_ses",harf_degistirme,harf_degistirme,harf_degistirme,1
+78,nt,10,y,Sabah kahvaltı yapmadan evden çıktım.,Sabah kahvaltı yapma bana ben çıktım.,"harf_degistirme,kelime_degistirme","harf_degistirme,kelime_degistirme",kelime_degistirme,kelime_degistirme,1
+79,nt,10,y,Kardeşim odasını toplamayı unuttu.,Kerdaş'ın modesini toplamayı unuttu.,"harf_degistirme,harf_atlama","harf_atlama,harf_degistirme",kelime_degistirme,kelime_degistirme,0
+80,nt,10,y,Dün gece geç saatlere kadar ders çalıştım.,Dün gaca geç seyitlere keder dersi çalıştım.,harf_degistirme,harf_degistirme,harf_degistirme,harf_degistirme,1
+81,nt,11,y,Tren istasyona geç geldi.,Tren istasyona geç galbi.,harf_degistirme,harf_degistirme,harf_degistirme,harf_degistirme,1
+82,nt,11,y,Programı dikkatlice incelememiz gerekiyor.,programı bir katlıca incelemeniz gerekiyor.,"harf_degistirme,harf_ekleme","harf_degistirme,harf_ekleme",kelime_degistirme,kelime_degistirme,0
+83,nt,11,y,Plan yaptım ve hemen uygulamaya başladım.,Bir an yaptım ve HENEM uygulanmaya başladım.,"harf_atlama,harf_degistirme","harf_atlama,harf_degistirme",harf_degistirme,harf_degistirme,1
+84,nt,12,y,Spor yapmak sağlığımız için önemlidir.,SİBOR YAPNAK SAĞLIIĞİMİZ İÇİN ÖNEMLİBİ,"hece_ekleme,harf_degistirme","harf_degistirme,harf_ekleme",kelime_degistirme,kelime_degistirme,0
+85,nt,12,y,Grup çalışması bize çok şey kattı.,Puruk çalışnası bize çok şey kattı.,"hece_ekleme,harf_degistirme,sert_yumusak_ses","harf_degistirme,harf_ekleme",harf_degistirme,harf_degistirme,1
+86,nt,12,y,Proje sunumunu yarın yapacağız.,Proje Sumunu'nu yarın yapacağız.,harf_yer_degistirme,harf_yer_degistirme,kelime_degistirme,kelime_degistirme,0
+87,nt,13,y,Kırmızı kalemi çantama koydum.,Kırmızı kameli çantama koydum.,"harf_degistirme,harf_yer_degistirme","harf_degistirme,harf_yer_degistirme",harf_yer_degistirme,harf_yer_degistirme,1
+88,nt,13,y,Öğretmen derste önemli konulara değindi.,Öğretmen Bers'te Önemli Tonulara Deyinti,"harf_degistirme,sert_yumusak_ses",harf_degistirme,harf_degistirme,harf_degistirme,1
+89,nt,13,y,Kitapçıdan yeni roman aldım.,Kitapçıdan yeni romam altım.,"harf_degistirme,sert_yumusak_ses",harf_degistirme,sert_yumusak_ses,harf_degistirme,1
+90,nt,14,y,Dışarıda yürürken temiz hava almak iyi geldi.,Tışarıta yürürken demiz hava almak iyi geldi.,"harf_degistirme,sert_yumusak_ses",harf_degistirme,sert_yumusak_ses,harf_degistirme,1
+91,nt,14,y,Bugün öğretmen yeni bir konu anlattı.,Bugün öğretmen yeni bir konu anlattı.,harf_yer_degistirme,harf_yer_degistirme,harf_degistirme,harf_degistirme,0
+92,nt,14,y,Arkadaşım bana yardım etmek istedi.,"Arkadaşım, Dan'a yardım etmek istedi.","harf_degistirme,sert_yumusak_ses",harf_degistirme,kelime_degistirme,kelime_degistirme,0
+93,nt,15,y,Sabah erkenden okula gitmek zorundaydım.,Sada erkenden okula gitmek zorundaydım.,"harf_degistirme,sert_yumusak_ses",harf_degistirme,harf_degistirme,harf_degistirme,1
+94,nt,15,y,Dün akşam kitap okumaya çalıştım.,Dün akşam kipat okumaya çalıştım.,harf_yer_degistirme,harf_yer_degistirme,harf_yer_degistirme,harf_yer_degistirme,1
+95,nt,15,y,Kütüphaneden yeni bir kitap aldım.,Tüküphane benyemi bir kipat aldım.,"harf_degistirme,kelime_atlama","belirsiz,harf_degistirme",harf_yer_degistirme,harf_yer_degistirme,0
+96,nt,16,y,Öğretmen bize dikkatli olmamız gerektiğini söyledi.,"Öğretmen Pize, dikkatli olmamız gerektiğini söyledi.",harf_atlama,harf_atlama,sert_yumusak_ses,harf_degistirme,0
+97,nt,16,y,Arkadaşlarımla birlikte güzel bir gün geçirdim.,Arkadaşlarımla dillik de güzeldir bümbeçir büm.,"kelime_degistirme,harf_degistirme","harf_degistirme,kelime_degistirme",harf_degistirme,harf_degistirme,1
+98,nt,16,y,Sabah kahvaltıda yumurta ve peynir yedim.,Sabah kahvaltıda yumurta ve beyni yiyebim,"harf_degistirme,sert_yumusak_ses",harf_degistirme,sert_yumusak_ses,harf_degistirme,1
+99,nt,17,y,Dün dışarıda uzun süre yürüdüm.,"Mün buşarıba, uzun süre ürüdüm.","sert_yumusak_ses,harf_atlama","harf_atlama,harf_degistirme",harf_degistirme,harf_degistirme,1
+100,nt,17,y,Bugün kendimi biraz yorgun hissediyorum.,Bugün kendimi biraz yorgun hissediyorum.,harf_degistirme,harf_degistirme,harf_degistirme,harf_degistirme,1
+101,nt,18,y,Bahçedeki çilekleri sepete koydum.,Bahçedeki çilkeleri sebede koydum.,"hece_atlama,harf_degistirme","harf_atlama,harf_degistirme",sert_yumusak_ses,harf_degistirme,1
+102,nt,18,y,Annem dolaptan temiz tabak çıkardı.,Annem dolaptan temiz tadak çıkardı.,harf_degistirme,harf_degistirme,harf_degistirme,harf_degistirme,1
+103,nt,18,y,Çocuk merdivenden dikkatlice indi.,Çocuk medrivenden dikkatlice indirin.,harf_yer_degistirme,harf_yer_degistirme,harf_yer_degistirme,harf_yer_degistirme,1
+104,nt,19,y,Sabah servisi kaçırmamak için koştum.,Sabah sevgisi kaçırmamak için koştuk.,harf_atlama,harf_atlama,harf_degistirme,harf_degistirme,0
+105,nt,19,y,Yemekten sonra sofrayı birlikte topladık.,Yemekten sonra sorfayı birlikte topladık.,harf_yer_degistirme,harf_yer_degistirme,harf_yer_degistirme,harf_yer_degistirme,1
+106,nt,19,y,Öğretmen resimdeki ayrıntıları anlattı.,Öğretmen resimdeki ayrıntıları anlattı.,harf_degistirme,harf_degistirme,harf_degistirme,harf_degistirme,1
+107,nt,20,y,Kardeşim oyuncak arabayı tamir etti.,Kareşim oyuncak erbayı tamir etti.,"harf_degistirme,harf_atlama","harf_atlama,harf_degistirme",harf_atlama,harf_atlama,1
+108,nt,20,y,Yağmur başlayınca şemsiyemi açtım.,Yağmur başlayınca şenşiyemi açtım.,harf_degistirme,harf_degistirme,harf_degistirme,harf_degistirme,1
+109,nt,20,y,Çantamdaki makası sıraya bıraktım.,Şantandaki nakası sıraya bıraktım.,"sert_yumusak_ses,harf_degistirme",harf_degistirme,harf_degistirme,harf_degistirme,1
+110,nt,21,y,Babam mutfaktaki musluğu tamir etti.,Babam mutfaktaki nusluğu tanır etti.,"harf_degistirme,kelime_degistirme","harf_degistirme,kelime_degistirme",harf_degistirme,harf_degistirme,1
+111,nt,21,y,Sınıfta herkes sırayla cevap verdi.,Sınıfta herkes sıyrıla cevap verdi.,hece_ekleme,harf_ekleme,harf_degistirme,harf_degistirme,0
+112,nt,21,y,Elindeki bardağı dikkatlice masaya koydu.,Elindeki dardağı dikkatlice masaya koydu.,sert_yumusak_ses,harf_degistirme,harf_degistirme,harf_degistirme,1
+113,nt,22,y,Çocuk bahçede kırmızı uçurtma uçurdu.,Çocuk baçede kırmızı uçurma uçurdu.,"harf_atlama,harf_degistirme","harf_atlama,harf_degistirme",harf_atlama,harf_atlama,1
+114,nt,22,y,Annem pazardan marul ve domates aldı.,Annem pazarda narul ve tomates aldı.,"harf_degistirme,harf_yer_degistirme","harf_degistirme,harf_yer_degistirme",sert_yumusak_ses,harf_degistirme,1
+115,nt,22,y,Kuzenim tablette yeni bir oyun açtı.,Kuzenim Taber'te yeni bir oyun açtı.,harf_degistirme,harf_degistirme,kelime_degistirme,kelime_degistirme,0
+116,nt,23,y,Şoför durağa yaklaşınca yavaşladı.,Şoför dura yaklaşınca yavaşladı.,"harf_atlama,harf_degistirme","harf_atlama,harf_degistirme",hece_atlama,harf_atlama,1
+117,nt,23,y,Öğrenci soruyu tahtada çözmeye çalıştı.,Öğrenci soruyu tahtada çömeye çalıştı.,"harf_atlama,harf_degistirme","harf_atlama,harf_degistirme",harf_atlama,harf_atlama,1
+118,nt,23,y,Annem perdeyi açıp odayı havalandırdı.,Annen badeyi açıp odayı havalandırdı.,harf_degistirme,harf_degistirme,harf_degistirme,harf_degistirme,1
+119,nt,23,y,Kardeşim aynadaki çizgiyi fark etti.,"Kardeşim, aynadaki Çigzi'yi fark etti.","harf_ekleme,harf_yer_degistirme","harf_ekleme,harf_yer_degistirme",kelime_degistirme,kelime_degistirme,0
+120,nt,23,y,Sabah marketten yoğurt ve zeytin aldım.,Sabah marketten yogurt ve zeynep aldım.,"hece_ekleme,harf_yer_degistirme","harf_ekleme,harf_yer_degistirme",harf_degistirme,harf_degistirme,0
+121,n,10,y,Çantamdaki makası sıraya bıraktım.,Çantamdaki nakhası sıraya bıraktım.,harf_degistirme,harf_degistirme,harf_degistirme,harf_degistirme,1
+122,n,10,y,Kuzenim tablette yeni bir oyun açtı.,Kuzenim tabelde yeni bir oyunu açtı.,harf_yer_degistirme,harf_yer_degistirme,sert_yumusak_ses,harf_degistirme,0
+123,n,10,y,Çocuk bahçede kırmızı uçurtma uçurdu.,Çocuk bahçede kırmızı uçurma uçurttu.,"harf_atlama,harf_degistirme","harf_atlama,harf_degistirme",sert_yumusak_ses,harf_degistirme,1
+124,n,10,y,Şoför durağa yaklaşınca yavaşladı.,Şoför duvara yaklaşıncaya başladı.,harf_atlama,harf_atlama,harf_degistirme,harf_degistirme,0
+125,n,11,y,Kuzenim tablette yeni bir oyun açtı.,Kuzenim Tabelt'te yeni bir oyun açtı.,harf_yer_degistirme,harf_yer_degistirme,kelime_degistirme,kelime_degistirme,0
+126,n,11,y,Çocuk bahçede kırmızı uçurtma uçurdu.,Çocuk bahçede kırmızı uçurma uçurdu.,harf_atlama,harf_atlama,harf_atlama,harf_atlama,1
+127,n,11,y,Çantamdaki makası sıraya bıraktım.,Çantamdaki nakası sıraya bıraktım.,harf_degistirme,harf_degistirme,harf_degistirme,harf_degistirme,1
+128,n,11,y,Yemekten sonra sofrayı birlikte topladık.,Yemekten sonra sorfayı birlikte topladık.,harf_yer_degistirme,harf_yer_degistirme,harf_yer_degistirme,harf_yer_degistirme,1
+129,n,11,y,Annem dolaptan temiz tabak çıkardı.,Annem dolaptan temiz tadak çıkardı.,sert_yumusak_ses,harf_degistirme,harf_degistirme,harf_degistirme,1
+130,n,11,y,Öğretmen resimdeki ayrıntıları anlattı.,Öğretmen resimdeki ayrıntıları anlattı.,"harf_atlama,harf_degistirme","harf_atlama,harf_degistirme",harf_degistirme,harf_degistirme,1
+131,n,12,y,Bahçedeki çilekleri sepete koydum.,Bahçedeki çilkeri sepete koydum.,hece_atlama,harf_atlama,hece_atlama,harf_atlama,1
+132,n,12,y,Annem dolaptan temiz tabak çıkardı.,Annem dolaptan temiz tadak çıkardı.,sert_yumusak_ses,harf_degistirme,harf_degistirme,harf_degistirme,1
+133,n,12,y,Çocuk merdivenden dikkatlice indi.,Çocuk medrivenden dikkat edeceğinde.,harf_yer_degistirme,harf_yer_degistirme,harf_yer_degistirme,harf_yer_degistirme,1
+134,n,12,y,Sabah servisi kaçırmamak için koştum.,Sabah sevgisi kaçırmamak için koştum.,harf_yer_degistirme,harf_yer_degistirme,harf_degistirme,harf_degistirme,0
+135,n,13,y,Arkadaşım bana yeni kalemini gösterdi.,Arkadaşım bana yeni kamerini gösterdi.,harf_yer_degistirme,harf_yer_degistirme,harf_degistirme,harf_degistirme,0
+136,n,13,y,Kapıyı kapatmayı unuttum.,Kabayı kapatmayı unuttum.,"sert_yumusak_ses,harf_degistirme",harf_degistirme,sert_yumusak_ses,harf_degistirme,1
+137,n,13,y,Dün akşam ailemle birlikte yemek yedik.,Dün akşam Alem ile birlikte yemek yedik.,harf_atlama,harf_atlama,kelime_degistirme,kelime_degistirme,0
+138,n,13,y,Kitapçıdan yeni roman aldım.,Aldım. Kitapçıdan yeni romam aldım.,harf_degistirme,harf_degistirme,harf_degistirme,harf_degistirme,1
+139,n,13,y,Kütüphaneden yeni bir kitap aldım.,Küçüphaneden yeni bir kipat aldım.,harf_yer_degistirme,harf_yer_degistirme,harf_yer_degistirme,harf_yer_degistirme,1
+140,n,14,y,Yağmur başlayınca şemsiyemi açtım.,Yağmur başlayınca şemsiye yemeği açtım.,harf_degistirme,harf_degistirme,kelime_degistirme,kelime_degistirme,0
+141,n,14,y,Elindeki bardağı dikkatlice masaya koydu.,Elindeki dardığı dikkatice masaya koydum.,sert_yumusak_ses,harf_degistirme,harf_degistirme,harf_degistirme,1
+142,n,14,y,Sabah servisi kaçırmamak için koştum.,Sabah sevgisi kaçırmamak için koştum.,harf_yer_degistirme,harf_yer_degistirme,harf_degistirme,harf_degistirme,0
+143,n,14,y,Babam bana pazardan bal aldı.,Tadam bana pazardan dal aldı.,sert_yumusak_ses,harf_degistirme,harf_degistirme,harf_degistirme,1
+144,n,15,y,Sabah kahvaltıda peynir ve zeytin yedim.,Sabah kahvaltıda peynir ve zeytin yedim.,sert_yumusak_ses,harf_degistirme,sert_yumusak_ses,harf_degistirme,1
+145,n,15,y,Arkadaşlarımla parkta futbol oynadım.,Arkadaşlarımla parkta futbol oynadım.,harf_atlama,harf_atlama,harf_atlama,harf_atlama,1
+146,n,15,y,Öğretmen ders sırasında önemli notlar verdi.,Öğretmen ders sırasında önemli notlar verdi.,harf_degistirme,harf_degistirme,harf_degistirme,harf_degistirme,1
+147,n,15,y,Okuldan sonra ödevlerimi tamamladım.,Okuldan sonra ödevlerimi tamamlattım.,sert_yumusak_ses,harf_degistirme,sert_yumusak_ses,harf_degistirme,1
+148,n,15,y,Annem akşam yemeğinde makarna yaptı.,Annem akşam yemeğinde makarbağı yaptı.,harf_ekleme,harf_ekleme,hece_ekleme,harf_ekleme,1
+149,n,15,y,Sabah erken kalkmak benim için zor oluyor.,Sabah erken kalkmak ben için zor oluyor.,hece_atlama,harf_atlama,hece_atlama,harf_atlama,1
+150,n,15,y,Arkadaşım bana yeni bir oyun gösterdi.,Arkadaşım bana yeni bir oyun gösterdi.,"harf_ekleme,harf_degistirme","harf_degistirme,harf_ekleme",harf_degistirme,harf_degistirme,1
+151,n,15,y,Annem sabah beni erkenden uyandırdı.,Annem sabah beni erkeğeden uyandırdı.,harf_degistirme,harf_degistirme,harf_degistirme,harf_degistirme,1
+152,n,15,y,Arkadaşım bana yardım ettiği için teşekkür etti.,Arkadaşım bana yardım ettiği için teşekkür ettim.,sert_yumusak_ses,harf_degistirme,harf_ekleme,harf_ekleme,0
+153,n,15,y,Sabah kahvaltı yaptıktan sonra dışarı çıktım.,Sabah kahvaltı yaptıktan sonra dışarı çıktım.,harf_atlama,harf_atlama,harf_atlama,harf_atlama,1
+154,n,15,y,Öğretmen bize dikkatli olmamız gerektiğini söyledi.,Öğretmen bize dikkatli olmamız gerektiğini söyledi.,harf_degistirme,harf_degistirme,harf_degistirme,harf_degistirme,1
+155,n,15,y,Okuldan sonra arkadaşlarımla birlikte yürüdüm.,Okuldan sonra arkadaşlarımla birlikte yürüdüm.,harf_atlama,harf_atlama,harf_atlama,harf_atlama,1
+156,n,15,y,Bugün sınıfta eğlenceli bir etkinlik yaptık.,Bugün sınıfta eğlenceli bir etkinlik yaptık.,harf_atlama,harf_atlama,harf_atlama,harf_atlama,1
+157,n,15,y,Okulda ders sırasında dikkatli olmaya çalıştım.,Okulda ders sırasında dikkali olmaya çalıştım.,harf_atlama,harf_atlama,harf_atlama,harf_atlama,1
+158,n,15,y,Sabah erkenden kalkıp okula hazırlanmak zorundaydım.,Sabah erkenden kalkıp okula hazırlanmak zorundaydım.,harf_degistirme,harf_degistirme,harf_degistirme,harf_degistirme,1
+159,n,15,y,Arkadaşlarımla birlikte güzel bir film izledik.,Arkadaşlarımla birlikte güzel bir film izledik.,harf_atlama,harf_atlama,harf_atlama,harf_atlama,1
+160,n,15,y,Bugün öğretmenimiz bize yeni bir konu anlattı.,Bugün öğretmenimiz bize yeni bir konu anlattı.,harf_atlama,harf_atlama,harf_atlama,harf_atlama,1
+161,n,15,y,Okulda ders sırasında dikkatli olmaya çalıştım.,Okulda ders sırasında dikkali olmaya çalıştım.,harf_atlama,harf_atlama,harf_atlama,harf_atlama,1
+162,n,15,y,Sabah kahvaltı yapmadan evden çıkmak beni zorladı.,Sabah kahvaltı yapmadan evden çıkmak beni zorladı.,harf_degistirme,harf_degistirme,harf_degistirme,harf_degistirme,1
+163,n,15,y,Bugün hava çok soğuk olduğu için kalın giyindim.,Bugün hava çok soğuk olduğu için kalın giyindim.,sert_yumusak_ses,harf_degistirme,sert_yumusak_ses,harf_degistirme,1
+164,n,15,y,Dün okula erken gittim.,Bugün oku'a erken gittim.,harf_atlama,harf_atlama,kelime_degistirme,kelime_degistirme,0
+165,n,15,y,Arkadaşımla parkta uzun süre yürüdük.,Arkadaşımla parkta uzun süre yürüdük.,"harf_atlama,harf_degistirme","harf_atlama,harf_degistirme",sert_yumusak_ses,harf_degistirme,1
+166,n,15,y,Öğretmen bugün yeni konuyu anlattı.,Öğretmem bugün yeni konuyu anlattı.,"harf_degistirme,harf_atlama","harf_atlama,harf_degistirme",harf_degistirme,harf_degistirme,1
+167,n,15,y,Dün akşam arkadaşlarımla sinemaya gittim.,Dün akşam arkadaşlarımla sınamaya gittim.,harf_atlama,harf_atlama,harf_degistirme,harf_degistirme,0
+168,n,15,y,Babam bana yeni bir kitap aldı.,Papağam bana yeni bir kitap aldı.,sert_yumusak_ses,harf_degistirme,sert_yumusak_ses,harf_degistirme,1
+169,n,15,y,Okuldan sonra eve gelip ders çalıştım.,Okuldan sonra eve gelip ders çalıttım.,harf_atlama,harf_atlama,harf_degistirme,harf_degistirme,0
+170,n,15,y,Kırmızı kalemi çantama koymayı unuttum.,Kırmızı kahveliyi çantama koymayı unuttum.,harf_yer_degistirme,harf_yer_degistirme,harf_degistirme,harf_degistirme,0
+171,n,15,y,Arkadaşım bana ödevlerimde yardım etti.,Arkadaşım bana ödevlerimle yardım etti.,hece_atlama,harf_atlama,harf_degistirme,harf_degistirme,0
+172,n,15,y,Öğretmen derste önemli konulara değindi.,Öğretmen ders de önemli konulara değendi.,harf_degistirme,harf_degistirme,harf_degistirme,harf_degistirme,1
+173,n,15,y,Bugün sınıfta yeni bir etkinlik yaptık.,Bugün sınıfta yeni bir etkinlik yaptık.,okuma_dogru,okuma_dogru,okuma_dogru,okuma_dogru,1
+174,n,15,y,Sabah kahvaltı yaptıktan sonra okula gittim.,Sabah kahvaltı yaptıktan sonra okula gittim.,harf_atlama,harf_atlama,harf_atlama,harf_atlama,1
+175,n,15,y,Öğretmen bize yeni bir proje verdi.,Öğretmen bize yeni bir proje verdi.,hece_ekleme,harf_ekleme,harf_ekleme,harf_ekleme,1
+176,n,15,y,Babam akşam bana bir hikaye okudu.,Babam akşam bana bir hikâye oktu.,okuma_dogru,okuma_dogru,sert_yumusak_ses,harf_degistirme,0
+177,n,15,y,Annem bana yeni kıyafetler aldı.,Annem bana yeni kıyfetler aldı.,okuma_dogru,okuma_dogru,harf_atlama,harf_atlama,0
+178,n,15,y,Öğretmen tahtaya önemli bilgiler yazdı.,Öğretmen tahtaya önemli bilgiler yazı.,okuma_dogru,okuma_dogru,harf_atlama,harf_atlama,0
+179,n,15,y,Arkadaşım benimle oyun oynamak istedi.,Arkadaşım benimle oyun oynamak istedi.,okuma_dogru,okuma_dogru,okuma_dogru,okuma_dogru,1
+180,n,15,y,Bugün derste çok dikkatli olmaya çalıştım.,Bugün derste çok dikkatli olmaya çalıştım.,harf_atlama,harf_atlama,harf_atlama,harf_atlama,1
+181,n,15,y,Öğretmen sorulara doğru cevaplar verdi.,Öğretmen sorulara doğru cevaplar verdi.,okuma_dogru,okuma_dogru,okuma_dogru,okuma_dogru,1
+182,n,1,y,Kitapları çantama koydum.,Çipatları çantama koydum.,harf_yer_degistirme,harf_yer_degistirme,harf_degistirme,harf_degistirme,0
+183,n,1,y,Kalemi masanın üstüne bıraktım.,Kameralı Masanın Üstüne Bıraktım,harf_yer_degistirme,harf_yer_degistirme,harf_degistirme,harf_degistirme,0
+184,n,1,y,Defterimi çantadan çıkardım.,tefterimi çantadan çıkardım,sert_yumusak_ses,harf_degistirme,sert_yumusak_ses,harf_degistirme,1
+185,n,2,y,Masadaki kitabı alıp çantama koydum.,Masadaki hip hop'u alıp çantama koydum.,"harf_degistirme,sert_yumusak_ses",harf_degistirme,kelime_degistirme,kelime_degistirme,0
+186,n,2,y,Sabah erken kalkıp hazırlanmak zorundaydım.,Sabah erken kalkıp hazırlanmak zorundaydım.,hece_ekleme,harf_ekleme,hece_ekleme,harf_ekleme,1
+187,n,2,y,Çantamdaki defteri öğretmene verdim.,Çantamdaki tef deri öğretmene verdim.,"sert_yumusak_ses,harf_yer_degistirme","harf_degistirme,harf_yer_degistirme",kelime_degistirme,kelime_degistirme,0
+188,n,2,y,Arkadaşım bana yeni kalemini gösterdi.,Arkadaşım bana yeni kamelini gösterdi.,harf_yer_degistirme,harf_yer_degistirme,harf_yer_degistirme,harf_yer_degistirme,1
+189,n,2,y,Bahçedeki çilekleri sepete koydum.,bahçedeki çilkeri sepete koydum,hece_atlama,harf_atlama,hece_atlama,harf_atlama,1
+190,n,2,y,Annem dolaptan temiz tabak çıkardı.,Annem dolaptan demiz tadak çıkardı.,sert_yumusak_ses,harf_degistirme,sert_yumusak_ses,harf_degistirme,1
+191,n,2,y,Çocuk merdivenden dikkatlice indi.,Çocuk medulvenden dikkat edecekti.,harf_yer_degistirme,harf_yer_degistirme,harf_degistirme,harf_degistirme,0
+192,n,2,y,Sabah servisi kaçırmamak için koştum.,Sabah sevgisi kaçırmamak için koştum.,harf_yer_degistirme,harf_yer_degistirme,harf_degistirme,harf_degistirme,0
+193,n,2,y,Yemekten sonra sofrayı birlikte topladık.,Yemekten sonra sorfayı birlikte dobladık.,"harf_yer_degistirme,sert_yumusak_ses","harf_degistirme,harf_yer_degistirme",sert_yumusak_ses,harf_degistirme,1
+194,n,2,y,Kitapları çantama koydum.,Kipaçları çantama koydum.,harf_yer_degistirme,harf_yer_degistirme,harf_degistirme,harf_degistirme,0
+195,n,2,y,Kalemi masanın üstüne bıraktım.,Kameli masanın üstüne bıraktım.,harf_yer_degistirme,harf_yer_degistirme,harf_yer_degistirme,harf_yer_degistirme,1
+196,n,2,y,Defterimi çantadan çıkardım.,Tepserimi çantadan çıkardım.,"harf_ekleme,sert_yumusak_ses","harf_degistirme,harf_ekleme",harf_degistirme,harf_degistirme,1
+197,n,2,y,Bahçede çocuklar oyun oynuyordu.,Bahçede çocuklar oyun oynuyordu.,harf_degistirme,harf_degistirme,harf_degistirme,harf_degistirme,1
+198,n,2,y,Kardeşim kalemini kaybetti.,Kardeşim kamelini kaybetti.,harf_yer_degistirme,harf_yer_degistirme,harf_yer_degistirme,harf_yer_degistirme,1
+199,n,2,y,Öğretmen sınıfa girince konuşmayı bıraktık.,Öğretmen sınıfa girince konuşmayı bratkık.,harf_yer_degistirme,harf_yer_degistirme,harf_degistirme,harf_degistirme,0
+200,n,3,y,Masadaki kitabı alıp çantama koydum.,Masadaki kibapı alıp çantama koydum.,harf_degistirme,harf_degistirme,sert_yumusak_ses,harf_degistirme,1
+201,n,3,y,Kitap okumak beni rahatlatır.,GİTAP OKUMAK BENİ RAHATLATIR,"sert_yumusak_ses,harf_ekleme","harf_degistirme,harf_ekleme",harf_degistirme,harf_degistirme,1
+202,n,3,y,Sabah kahvaltı yapmadan evden çıktım.,Sabah kahvaltı yapmadan evden çıktım.,harf_atlama,harf_atlama,harf_atlama,harf_atlama,1
+203,n,3,y,Kırmızı kalemi çantama koydum.,Kırmızı kameli çantama koydum.,harf_yer_degistirme,harf_yer_degistirme,harf_yer_degistirme,harf_yer_degistirme,1
+204,n,3,y,Arkadaşım bana yardım etmek istedi.,Arkadaşım bana yardım etmek istedi.,harf_atlama,harf_atlama,harf_atlama,harf_atlama,1
+205,n,4,y,Öğretmen sınıfa girince konuşmayı bıraktık.,Öğretmen sınıfa girince konuşmayı bırakık.,harf_yer_degistirme,harf_yer_degistirme,harf_atlama,harf_atlama,0
+206,n,4,y,Küçük kardeşim bugün okula gitti.,Küçük kardeşim bugün okula gitti.,"sert_yumusak_ses,harf_degistirme",harf_degistirme,sert_yumusak_ses,harf_degistirme,1
+207,n,4,y,Öğretmen tahtaya yeni kelimeler yazdı.,Öğretmen tahtaya yeni kemler yazdı.,hece_atlama,harf_atlama,hece_atlama,harf_atlama,1
+208,n,4,y,Grup çalışması bize çok şey kattı.,Guyrup çalışması bize çok şey kattı.,hece_ekleme,harf_ekleme,hece_ekleme,harf_ekleme,1
+209,n,4,y,Dün dışarıda uzun süre yürüdüm.,Dün dışarıda uzun süre yuturum.,"harf_degistirme,kelime_degistirme","harf_degistirme,kelime_degistirme",harf_degistirme,harf_degistirme,1
+210,n,5,y,Bahçedeki kediler mama yedi.,Bahçedeki kediler mama yedi.,sert_yumusak_ses,harf_degistirme,sert_yumusak_ses,harf_degistirme,1
+211,n,5,y,Kardeşim kalemini kaybetti.,Kardeşim kamerayı kaybetti.,harf_yer_degistirme,harf_yer_degistirme,harf_degistirme,harf_degistirme,0
+212,n,5,y,Kardeşim odasını toplamayı unuttu.,Kardeşim odasını toplayı unuttu.,hece_atlama,harf_atlama,hece_atlama,harf_atlama,1
+213,n,5,y,Bugün kendimi biraz yorgun hissediyorum.,Bugün kendimi biraz yongun hissediyorum.,harf_degistirme,harf_degistirme,harf_degistirme,harf_degistirme,1
+214,n,5,y,Planını uygulayacağız.,Proye sunumunu yarın yapacağız.,kelime_degistirme,kelime_degistirme,kelime_degistirme,kelime_degistirme,1
+215,n,6,y,Dün akşam kitap okumaya çalıştım.,Dün akşam kipat okumaya çalıştım.,harf_yer_degistirme,harf_yer_degistirme,harf_yer_degistirme,harf_yer_degistirme,1
+216,n,6,y,Öğrenciler sınıfta öğretmeni dinledi.,Öğrenciler sınıfta öğretmeni dinledi.,hece_ekleme,harf_ekleme,harf_ekleme,harf_ekleme,1
+217,n,6,y,Plan yaptım ve hemen uygulamaya başladım.,planı yaptım ve hemen uygulamaya başladım,hece_ekleme,harf_ekleme,harf_ekleme,harf_ekleme,1
+218,n,6,y,Pencereden dışarı baktım.,Ben Cere'den dışarı baktım.,sert_yumusak_ses,harf_degistirme,kelime_degistirme,kelime_degistirme,0
+219,n,6,y,Sabah erkenden okula gitmek zorundayım.,Sabah erkenden okula girmek zorundaydım.,harf_degistirme,harf_degistirme,harf_degistirme,harf_degistirme,1
+220,n,7,y,Çantamdaki defteri öğretmene verdim.,Çantamdaki tefteri öğretmene verdim.,"sert_yumusak_ses,harf_yer_degistirme","harf_degistirme,harf_yer_degistirme",sert_yumusak_ses,harf_degistirme,1
+221,n,7,y,Kütüphanede sessiz bir köşede oturdum.,Kütüphanede sessiz bir köyde oturdum.,harf_degistirme,harf_degistirme,harf_degistirme,harf_degistirme,1
+222,n,7,y,Spor yapmak sağlığımız için önemlidir.,Spor yapmak sağlığınız için önemlidir.,hece_ekleme,harf_ekleme,harf_degistirme,harf_degistirme,0
+223,n,7,y,Öğretmen bize dikkatli olmamız gerektiğini söyledi.,Öğretmen bize dikkatli olmamız gerektiğini söyledi.,harf_degistirme,harf_degistirme,harf_degistirme,harf_degistirme,1
+224,n,8,y,Elindeki bardağı dikkatlice masaya koydu.,Elindeki dardığı dikkatlice masaya koydu.,sert_yumusak_ses,harf_degistirme,harf_degistirme,harf_degistirme,1
+225,n,8,y,Sınıfta herkes sırayla cevap verdi.,Sınıfta herkes suyurla cevaplardı.,"hece_ekleme,harf_degistirme","harf_degistirme,harf_ekleme",kelime_degistirme,kelime_degistirme,0
+226,n,8,y,Çantamdaki makası sıraya bıraktım.,Çantamdaki nakası sıraya bıraktım.,"harf_degistirme,harf_ekleme","harf_degistirme,harf_ekleme",harf_degistirme,harf_degistirme,1
+227,n,8,y,Kardeşim oyuncak arabayı tamir etti.,Kardeşim oyuncak arabayı tahmin etti.,harf_atlama,harf_atlama,harf_degistirme,harf_degistirme,0
+228,n,8,y,Yemekten sonra sofrayı birlikte topladık.,Yemekten sonra sorfayı birlikte topladık.,harf_yer_degistirme,harf_yer_degistirme,harf_yer_degistirme,harf_yer_degistirme,1
+229,n,9,y,Öğrenci soruyu tahtada çözmeye çalıştı.,Öğrenci soruyu tahtada çömeye çalıştı.,"harf_atlama,harf_degistirme","harf_atlama,harf_degistirme",harf_atlama,harf_atlama,1
+230,n,9,y,Annem perdeyi açıp odayı havalandırdı.,Annem beldeyi açıp odayı havalandırdı.,sert_yumusak_ses,harf_degistirme,sert_yumusak_ses,harf_degistirme,1
+231,n,9,y,Sabah marketten yoğurt ve zeytin aldım.,Sabah marketten yoğurt ve zeynit aldım.,"hece_ekleme,harf_yer_degistirme","harf_ekleme,harf_yer_degistirme",harf_yer_degistirme,harf_yer_degistirme,1
+232,n,9,y,Kardeşim aynadaki çizgiyi fark etti.,Kardeşim aynadaki cikziyi fark etti.,"harf_ekleme,harf_yer_degistirme","harf_ekleme,harf_yer_degistirme",harf_degistirme,harf_degistirme,0
+233,n,9,y,Annem pazardan marul ve domates aldı.,Annem pazardan narol ve tomates aldı.,"harf_degistirme,harf_yer_degistirme","harf_degistirme,harf_yer_degistirme",harf_degistirme,harf_degistirme,1

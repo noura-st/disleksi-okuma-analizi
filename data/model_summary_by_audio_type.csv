@@ -1,0 +1,11 @@
+﻿audio_type,model_name,avg_wer,avg_cer,exact_match_rate,total_audio
+d,base,0.348043,0.164874,0.420601,233
+d,google-stt,0.237901,0.160424,0.635193,233
+d,wav2vec2-xls-r-turkish,0.325005,0.148487,0.437768,233
+d,whisper-medium,0.192137,0.127903,0.742489,233
+d,whisper-small,0.251328,0.143164,0.630901,233
+y,base,0.568061,0.235501,0.060086,233
+y,google-stt,0.354639,0.196568,0.356223,233
+y,wav2vec2-xls-r-turkish,0.530283,0.193260,0.017167,233
+y,whisper-medium,0.387952,0.175537,0.193133,233
+y,whisper-small,0.468971,0.195587,0.124464,233

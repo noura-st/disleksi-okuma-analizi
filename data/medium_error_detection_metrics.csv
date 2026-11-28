@@ -1,0 +1,8 @@
+﻿label,precision,recall,f1_score,support,true_positive,false_positive,false_negative
+belirsiz,0.000000,0.000000,0.000000,2,0,1,2
+harf_atlama,0.891892,0.540984,0.673469,61,33,4,28
+harf_degistirme,0.710145,0.809917,0.756757,121,98,40,23
+harf_ekleme,0.857143,0.240000,0.375000,25,6,1,19
+harf_yer_degistirme,0.958333,0.359375,0.522727,64,23,1,41
+kelime_degistirme,0.086957,0.285714,0.133333,7,2,21,5
+okuma_dogru,1.000000,0.500000,0.666667,6,3,0,3

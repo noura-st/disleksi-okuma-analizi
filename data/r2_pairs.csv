@@ -1,0 +1,71 @@
+pair_id,recorder,person_id,order,correct_audio,error_audio,correct_text
+1,nt,10,28,audio_wav/r2/nt_10_28_d.wav,audio_wav/r2/nt_10_28_y.wav,Sabah kahvaltı yapmadan evden çıktım.
+2,nt,10,29,audio_wav/r2/nt_10_29_d.wav,audio_wav/r2/nt_10_29_y.wav,Kardeşim odasını toplamayı unuttu.
+3,nt,10,30,audio_wav/r2/nt_10_30_d.wav,audio_wav/r2/nt_10_30_y.wav,Dün gece geç saatlere kadar ders çalıştım.
+4,nt,11,31,audio_wav/r2/nt_11_31_d.wav,audio_wav/r2/nt_11_31_y.wav,Tren istasyona geç geldi.
+5,nt,11,32,audio_wav/r2/nt_11_32_d.wav,audio_wav/r2/nt_11_32_y.wav,Programı dikkatlice incelememiz gerekiyor.
+6,nt,11,33,audio_wav/r2/nt_11_33_d.wav,audio_wav/r2/nt_11_33_y.wav,Plan yaptım ve hemen uygulamaya başladım.
+7,nt,12,34,audio_wav/r2/nt_12_34_d.wav,audio_wav/r2/nt_12_34_y.wav,Spor yapmak sağlığımız için önemlidir.
+8,nt,12,35,audio_wav/r2/nt_12_35_d.wav,audio_wav/r2/nt_12_35_y.wav,Grup çalışması bize çok şey kattı.
+9,nt,12,36,audio_wav/r2/nt_12_36_d.wav,audio_wav/r2/nt_12_36_y.wav,Proje sunumunu yarın yapacağız.
+10,nt,13,37,audio_wav/r2/nt_13_37_d.wav,audio_wav/r2/nt_13_37_y.wav,Kırmızı kalemi çantama koydum.
+11,nt,13,38,audio_wav/r2/nt_13_38_d.wav,audio_wav/r2/nt_13_38_y.wav,Öğretmen derste önemli konulara değindi.
+12,nt,13,39,audio_wav/r2/nt_13_39_d.wav,audio_wav/r2/nt_13_39_y.wav,Kitapçıdan yeni roman aldım.
+13,nt,14,40,audio_wav/r2/nt_14_40_d.wav,audio_wav/r2/nt_14_40_y.wav,Dışarıda yürürken temiz hava almak iyi geldi.
+14,nt,14,41,audio_wav/r2/nt_14_41_d.wav,audio_wav/r2/nt_14_41_y.wav,Bugün öğretmen yeni bir konu anlattı.
+15,nt,14,42,audio_wav/r2/nt_14_42_d.wav,audio_wav/r2/nt_14_42_y.wav,Arkadaşım bana yardım etmek istedi.
+16,nt,15,43,audio_wav/r2/nt_15_43_d.wav,audio_wav/r2/nt_15_43_y.wav,Sabah erkenden okula gitmek zorundaydım.
+17,nt,15,44,audio_wav/r2/nt_15_44_d.wav,audio_wav/r2/nt_15_44_y.wav,Dün akşam kitap okumaya çalıştım.
+18,nt,15,45,audio_wav/r2/nt_15_45_d.wav,audio_wav/r2/nt_15_45_y.wav,Kütüphaneden yeni bir kitap aldım.
+19,nt,16,46,audio_wav/r2/nt_16_46_d.wav,audio_wav/r2/nt_16_46_y.wav,Öğretmen bize dikkatli olmamız gerektiğini söyledi.
+20,nt,16,47,audio_wav/r2/nt_16_47_d.wav,audio_wav/r2/nt_16_47_y.wav,Arkadaşlarımla birlikte güzel bir gün geçirdim.
+21,nt,16,48,audio_wav/r2/nt_16_48_d.wav,audio_wav/r2/nt_16_48_y.wav,Sabah kahvaltıda yumurta ve peynir yedim.
+22,nt,17,49,audio_wav/r2/nt_17_49_d.wav,audio_wav/r2/nt_17_49_y.wav,Dün dışarıda uzun süre yürüdüm.
+23,nt,17,50,audio_wav/r2/nt_17_50_d.wav,audio_wav/r2/nt_17_50_y.wav,Bahçedeki çilekleri sepete koydum.
+24,nt,18,51,audio_wav/r2/nt_18_51_d.wav,audio_wav/r2/nt_18_51_y.wav,Annem dolaptan temiz tabak çıkardı.
+25,nt,18,52,audio_wav/r2/nt_18_52_d.wav,audio_wav/r2/nt_18_52_y.wav,Çocuk merdivenden dikkatlice indi.
+26,nt,18,53,audio_wav/r2/nt_18_53_d.wav,audio_wav/r2/nt_18_53_y.wav,Sabah servisi kaçırmamak için koştum.
+27,nt,19,54,audio_wav/r2/nt_19_54_d.wav,audio_wav/r2/nt_19_54_y.wav,Yemekten sonra sofrayı birlikte topladık.
+28,nt,19,55,audio_wav/r2/nt_19_55_d.wav,audio_wav/r2/nt_19_55_y.wav,Öğretmen resimdeki ayrıntıları anlattı.
+29,nt,19,56,audio_wav/r2/nt_19_56_d.wav,audio_wav/r2/nt_19_56_y.wav,Kardeşim oyuncak arabayı tamir etti.
+30,nt,1,1,audio_wav/r2/nt_1_1_d.wav,audio_wav/r2/nt_1_1_y.wav,Kitapları çantama koydum.
+31,nt,1,2,audio_wav/r2/nt_1_2_d.wav,audio_wav/r2/nt_1_2_y.wav,Kalemi masanın üstüne bıraktım.
+32,nt,1,3,audio_wav/r2/nt_1_3_d.wav,audio_wav/r2/nt_1_3_y.wav,Defterimi çantadan çıkardım.
+33,nt,20,57,audio_wav/r2/nt_20_57_d.wav,audio_wav/r2/nt_20_57_y.wav,Yağmur başlayınca şemsiyemi açtım.
+34,nt,20,58,audio_wav/r2/nt_20_58_d.wav,audio_wav/r2/nt_20_58_y.wav,Çantamdaki makası sıraya bıraktım.
+35,nt,20,59,audio_wav/r2/nt_20_59_d.wav,audio_wav/r2/nt_20_59_y.wav,Babam mutfaktaki musluğu tamir etti.
+36,nt,21,60,audio_wav/r2/nt_21_60_d.wav,audio_wav/r2/nt_21_60_y.wav,Sınıfta herkes sırayla cevap verdi.
+37,nt,21,61,audio_wav/r2/nt_21_61_d.wav,audio_wav/r2/nt_21_61_y.wav,Elindeki bardağı dikkatlice masaya koydu.
+38,nt,21,62,audio_wav/r2/nt_21_62_d.wav,audio_wav/r2/nt_21_62_y.wav,Çocuk bahçede kırmızı uçurtma uçurdu.
+39,nt,22,63,audio_wav/r2/nt_22_63_d.wav,audio_wav/r2/nt_22_63_y.wav,Annem pazardan marul ve domates aldı.
+40,nt,22,64,audio_wav/r2/nt_22_64_d.wav,audio_wav/r2/nt_22_64_y.wav,Kuzenim tablette yeni bir oyun açtı.
+41,nt,22,65,audio_wav/r2/nt_22_65_d.wav,audio_wav/r2/nt_22_65_y.wav,Şoför durağa yaklaşınca yavaşladı.
+42,nt,23,66,audio_wav/r2/nt_23_66_d.wav,audio_wav/r2/nt_23_66_y.wav,Öğrenci soruyu tahtada çözmeye çalıştı.
+43,nt,23,67,audio_wav/r2/nt_23_67_d.wav,audio_wav/r2/nt_23_67_y.wav,Annem perdeyi açıp odayı havalandırdı.
+44,nt,23,68,audio_wav/r2/nt_23_68_d.wav,audio_wav/r2/nt_23_68_y.wav,Kardeşim aynadaki çizgiyi fark etti.
+45,nt,23,69,audio_wav/r2/nt_23_69_d.wav,audio_wav/r2/nt_23_69_y.wav,Sabah marketten yoğurt ve zeytin aldım.
+46,nt,23,70,audio_wav/r2/nt_23_70_d.wav,audio_wav/r2/nt_23_70_y.wav,Bugün kendimi biraz yorgun hissediyorum.
+47,nt,2,4,audio_wav/r2/nt_2_4_d.wav,audio_wav/r2/nt_2_4_y.wav,Bahçede çocuklar oyun oynuyordu.
+48,nt,2,5,audio_wav/r2/nt_2_5_d.wav,audio_wav/r2/nt_2_5_y.wav,Kardeşim kalemini kaybetti.
+49,nt,2,6,audio_wav/r2/nt_2_6_d.wav,audio_wav/r2/nt_2_6_y.wav,Öğretmen sınıfa girince konuşmeyi bıraktık.
+50,nt,3,7,audio_wav/r2/nt_3_7_d.wav,audio_wav/r2/nt_3_7_y.wav,Masadaki kitabı alıp çantama koydum.
+51,nt,3,8,audio_wav/r2/nt_3_8_d.wav,audio_wav/r2/nt_3_8_y.wav,Sabah erken kalkıp hazırlanmak zorundaydım.
+52,nt,3,9,audio_wav/r2/nt_3_9_d.wav,audio_wav/r2/nt_3_9_y.wav,Çantamdaki defteri öğretmene verdim.
+53,nt,4,10,audio_wav/r2/nt_4_10_d.wav,audio_wav/r2/nt_4_10_y.wav,Arkadaşım bana yeni kalemini gösterdi.
+54,nt,4,11,audio_wav/r2/nt_4_11_d.wav,audio_wav/r2/nt_4_11_y.wav,Babam bana pazardan bal aldı.
+55,nt,4,12,audio_wav/r2/nt_4_12_d.wav,audio_wav/r2/nt_4_12_y.wav,Dün parkta top oynadık.
+56,nt,5,13,audio_wav/r2/nt_5_13_d.wav,audio_wav/r2/nt_5_13_y.wav,Kapıyı kapatmayı unuttum.
+57,nt,5,14,audio_wav/r2/nt_5_14_d.wav,audio_wav/r2/nt_5_14_y.wav,Küçük kardeşim bugün okula gitti.
+58,nt,5,15,audio_wav/r2/nt_5_15_d.wav,audio_wav/r2/nt_5_15_y.wav,Tavuk yemeği çok güzeldi.
+59,nt,6,16,audio_wav/r2/nt_6_16_d.wav,audio_wav/r2/nt_6_16_y.wav,Pencereden dışarı baktım.
+60,nt,6,17,audio_wav/r2/nt_6_17_d.wav,audio_wav/r2/nt_6_17_y.wav,Kitap okumak beni rahatlatır.
+61,nt,6,18,audio_wav/r2/nt_6_18_d.wav,audio_wav/r2/nt_6_18_y.wav,Bahçedeki kediler mama yedi.
+62,nt,7,19,audio_wav/r2/nt_7_19_d.wav,audio_wav/r2/nt_7_19_y.wav,Dün akşam bir arkadaşım geldi.
+63,nt,7,20,audio_wav/r2/nt_7_20_d.wav,audio_wav/r2/nt_7_20_y.wav,Kalabalık bir ortamda konuşmak zor oldu.
+64,nt,7,21,audio_wav/r2/nt_7_21_d.wav,audio_wav/r2/nt_7_21_y.wav,Arkadaşımla birlikte sinemaya gittim.
+65,nt,8,22,audio_wav/r2/nt_8_22_d.wav,audio_wav/r2/nt_8_22_y.wav,Öğretmen tahtaya yeni kelimeler yazdı.
+66,nt,8,23,audio_wav/r2/nt_8_23_d.wav,audio_wav/r2/nt_8_23_y.wav,Kütüphanede sessiz bir köşede oturdum.
+67,nt,8,24,audio_wav/r2/nt_8_24_d.wav,audio_wav/r2/nt_8_24_y.wav,Sabah hazırlanırken çok acele ettim.
+68,nt,9,25,audio_wav/r2/nt_9_25_d.wav,audio_wav/r2/nt_9_25_y.wav,Dün akşam ailemle birlikte yemek yedik.
+69,nt,9,26,audio_wav/r2/nt_9_26_d.wav,audio_wav/r2/nt_9_26_y.wav,Arkadaşım benimle konuşmak istedi.
+70,nt,9,27,audio_wav/r2/nt_9_27_d.wav,audio_wav/r2/nt_9_27_y.wav,Öğrenci⁠ler sınıfta öğretmeni dinledi.

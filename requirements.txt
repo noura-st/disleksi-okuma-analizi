@@ -1,0 +1,6 @@
+fastapi
+uvicorn[standard]
+python-multipart
+numpy
+openai-whisper
+imageio-ffmpeg

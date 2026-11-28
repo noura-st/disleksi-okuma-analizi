@@ -1,0 +1,6 @@
+﻿audio_type,model_name,avg_wer,avg_cer,exact_match_rate,total_audio
+d,base,0.348043,0.164874,0.420601,233
+d,google-stt,0.237901,0.160424,0.635193,233
+d,wav2vec2-xls-r-turkish,0.325005,0.148487,0.437768,233
+d,whisper-medium,0.192137,0.127903,0.742489,233
+d,whisper-small,0.251328,0.143164,0.630901,233

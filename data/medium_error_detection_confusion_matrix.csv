@@ -1,0 +1,8 @@
+﻿actual_label,belirsiz,harf_atlama,harf_degistirme,harf_ekleme,harf_yer_degistirme,kelime_degistirme,okuma_dogru
+belirsiz,0,0,0,0,1,1,0
+harf_atlama,0,33,20,0,3,5,0
+harf_degistirme,0,6,98,1,2,14,0
+harf_ekleme,0,1,12,6,2,4,0
+harf_yer_degistirme,1,2,33,0,23,5,0
+kelime_degistirme,0,0,5,0,0,2,0
+okuma_dogru,0,2,1,0,0,0,3

@@ -1,0 +1,6 @@
+﻿model_name,wer,cer,exact_match_rate,exact_match_percent,exact_match_count,total_audio
+base,0.420354,0.182907,0.268240,26.82,125,466
+google-stt,0.329943,0.176940,0.343348,34.33,160,466
+wav2vec2-xls-r-turkish,0.365487,0.151286,0.326180,32.62,152,466
+whisper-medium,0.146903,0.033524,0.557940,55.79,260,466
+whisper-small,0.279965,0.119229,0.444206,44.42,207,466

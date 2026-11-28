@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Whisper weights: 1.4 GB, downloaded by openai-whisper on first use
+models/
+*.pt
+*.bin
+
+# Audio: participant recordings are personal data, never committed
+audio_raw/
+audio_wav/
+*.wav
+*.mp3
+
+# Google service account keys
+*-[0-9a-f]*.json
+serviceAccount*.json
+*credentials*.json
+
+# Render / local env
+.env
+.env.*
+
+# Flutter / Android
+mobile_app/build/
+mobile_app/.dart_tool/
+mobile_app/.flutter-plugins
+mobile_app/.flutter-plugins-dependencies
+mobile_app/android/local.properties
+mobile_app/android/.gradle/
+mobile_app/android/certs/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini

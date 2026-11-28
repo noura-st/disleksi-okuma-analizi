@@ -1,0 +1,352 @@
+[
+  {
+    "id": "hd_001",
+    "error_label": "harf_degistirme",
+    "sub_type": "b-d",
+    "difficulty": "easy",
+    "sentence": "Dedem bahçede badem topladı."
+  },
+  {
+    "id": "hd_002",
+    "error_label": "harf_degistirme",
+    "sub_type": "p-b",
+    "difficulty": "easy",
+    "sentence": "Bahar pazardan pembe balon aldı."
+  },
+  {
+    "id": "hd_003",
+    "error_label": "harf_degistirme",
+    "sub_type": "m-n",
+    "difficulty": "easy",
+    "sentence": "Mert masanın yanında meyve yedi."
+  },
+  {
+    "id": "hd_004",
+    "error_label": "harf_degistirme",
+    "sub_type": "d-t",
+    "difficulty": "easy",
+    "sentence": "Deniz tahtadaki tarihi dikkatle okudu."
+  },
+  {
+    "id": "hd_005",
+    "error_label": "harf_degistirme",
+    "sub_type": "g-k",
+    "difficulty": "medium",
+    "sentence": "Gökhan kırmızı gömleğini dolaba koydu."
+  },
+  {
+    "id": "hd_006",
+    "error_label": "harf_degistirme",
+    "sub_type": "s-z",
+    "difficulty": "medium",
+    "sentence": "Zeynep sabah sınıfta sessizce oturdu."
+  },
+  {
+    "id": "hd_007",
+    "error_label": "harf_degistirme",
+    "sub_type": "f-v",
+    "difficulty": "medium",
+    "sentence": "Ferdi vazodaki fidanı dikkatlice suladı."
+  },
+  {
+    "id": "hd_008",
+    "error_label": "harf_degistirme",
+    "sub_type": "c-ç",
+    "difficulty": "medium",
+    "sentence": "Çocuk camdaki çiçekleri tek tek saydı."
+  },
+  {
+    "id": "hd_009",
+    "error_label": "harf_degistirme",
+    "sub_type": "r-l",
+    "difficulty": "hard",
+    "sentence": "Lale kırmızı renkli kalemi rafa bıraktı."
+  },
+  {
+    "id": "hd_010",
+    "error_label": "harf_degistirme",
+    "sub_type": "b-d",
+    "difficulty": "hard",
+    "sentence": "Burak derin dolaptan büyük bir defter aldı."
+  },
+  {
+    "id": "hyd_001",
+    "error_label": "harf_yer_degistirme",
+    "sub_type": "harf sırası karışması",
+    "difficulty": "easy",
+    "sentence": "Kitabı çantama koymadan önce kapattım."
+  },
+  {
+    "id": "hyd_002",
+    "error_label": "harf_yer_degistirme",
+    "sub_type": "harf sırası karışması",
+    "difficulty": "easy",
+    "sentence": "Portakal suyunu bardağa dikkatlice döktüm."
+  },
+  {
+    "id": "hyd_003",
+    "error_label": "harf_yer_degistirme",
+    "sub_type": "hece sırası karışması",
+    "difficulty": "easy",
+    "sentence": "Kelebek bahçedeki çiçeğin üzerine kondu."
+  },
+  {
+    "id": "hyd_004",
+    "error_label": "harf_yer_degistirme",
+    "sub_type": "kelime içi harf yer değiştirmesi",
+    "difficulty": "medium",
+    "sentence": "Kalemlik masanın kenarında duruyordu."
+  },
+  {
+    "id": "hyd_005",
+    "error_label": "harf_yer_degistirme",
+    "sub_type": "hece sırası karışması",
+    "difficulty": "medium",
+    "sentence": "Telefonu çantasından çıkarıp annesine verdi."
+  },
+  {
+    "id": "hyd_006",
+    "error_label": "harf_yer_degistirme",
+    "sub_type": "harf sırası karışması",
+    "difficulty": "medium",
+    "sentence": "Arkadaşım defterdeki soruyu hızlıca çözdü."
+  },
+  {
+    "id": "hyd_007",
+    "error_label": "harf_yer_degistirme",
+    "sub_type": "kelime içi harf yer değiştirmesi",
+    "difficulty": "medium",
+    "sentence": "Çocuk oyuncak trenini halının üstüne koydu."
+  },
+  {
+    "id": "hyd_008",
+    "error_label": "harf_yer_degistirme",
+    "sub_type": "hece sırası karışması",
+    "difficulty": "hard",
+    "sentence": "Kütüphanedeki kitapları alfabetik sıraya dizdik."
+  },
+  {
+    "id": "hyd_009",
+    "error_label": "harf_yer_degistirme",
+    "sub_type": "harf sırası karışması",
+    "difficulty": "hard",
+    "sentence": "Programı açınca karşımıza renkli bir ekran çıktı."
+  },
+  {
+    "id": "hyd_010",
+    "error_label": "harf_yer_degistirme",
+    "sub_type": "kelime içi harf yer değiştirmesi",
+    "difficulty": "hard",
+    "sentence": "Öğrenciler tahtadaki kelimeleri sırayla okudu."
+  },
+  {
+    "id": "ha_001",
+    "error_label": "harf_atlama",
+    "sub_type": "kelime başı harf atlama",
+    "difficulty": "easy",
+    "sentence": "Bahçede sarı çiçekler açtı."
+  },
+  {
+    "id": "ha_002",
+    "error_label": "harf_atlama",
+    "sub_type": "kelime ortası harf atlama",
+    "difficulty": "easy",
+    "sentence": "Kalemimi çantanın içine koydum."
+  },
+  {
+    "id": "ha_003",
+    "error_label": "harf_atlama",
+    "sub_type": "kelime sonu harf atlama",
+    "difficulty": "easy",
+    "sentence": "Annem pazardan taze marul aldı."
+  },
+  {
+    "id": "ha_004",
+    "error_label": "harf_atlama",
+    "sub_type": "uzun kelimede harf atlama",
+    "difficulty": "medium",
+    "sentence": "Öğretmenimiz sorumluluklarımızı dikkatle anlattı."
+  },
+  {
+    "id": "ha_005",
+    "error_label": "harf_atlama",
+    "sub_type": "kelime başı harf atlama",
+    "difficulty": "medium",
+    "sentence": "Tren istasyona zamanında geldi."
+  },
+  {
+    "id": "ha_006",
+    "error_label": "harf_atlama",
+    "sub_type": "kelime ortası harf atlama",
+    "difficulty": "medium",
+    "sentence": "Kardeşim merdivenden yavaşça indi."
+  },
+  {
+    "id": "ha_007",
+    "error_label": "harf_atlama",
+    "sub_type": "kelime sonu harf atlama",
+    "difficulty": "medium",
+    "sentence": "Çocuk kırmızı uçurtmasını gökyüzüne saldı."
+  },
+  {
+    "id": "ha_008",
+    "error_label": "harf_atlama",
+    "sub_type": "uzun kelimede harf atlama",
+    "difficulty": "hard",
+    "sentence": "Kütüphanedeki ansiklopedileri dikkatlice inceledik."
+  },
+  {
+    "id": "ha_009",
+    "error_label": "harf_atlama",
+    "sub_type": "kelime ortası harf atlama",
+    "difficulty": "hard",
+    "sentence": "Arkadaşlarımla birlikte sinemaya gitmek istedim."
+  },
+  {
+    "id": "ha_010",
+    "error_label": "harf_atlama",
+    "sub_type": "uzun kelimede harf atlama",
+    "difficulty": "hard",
+    "sentence": "Hazırlıklarımızı tamamlayınca sunuma başladık."
+  },
+  {
+    "id": "he_001",
+    "error_label": "harf_ekleme",
+    "sub_type": "fazladan harf ekleme",
+    "difficulty": "easy",
+    "sentence": "Ali topu sepete attı."
+  },
+  {
+    "id": "he_002",
+    "error_label": "harf_ekleme",
+    "sub_type": "fazladan hece ekleme",
+    "difficulty": "easy",
+    "sentence": "Ayşe sabah okula gitti."
+  },
+  {
+    "id": "he_003",
+    "error_label": "harf_ekleme",
+    "sub_type": "kelime sonuna ses ekleme",
+    "difficulty": "easy",
+    "sentence": "Babam camı yavaşça açtı."
+  },
+  {
+    "id": "he_004",
+    "error_label": "harf_ekleme",
+    "sub_type": "fazladan harf ekleme",
+    "difficulty": "medium",
+    "sentence": "Defterimi masanın üstünde unuttum."
+  },
+  {
+    "id": "he_005",
+    "error_label": "harf_ekleme",
+    "sub_type": "fazladan hece ekleme",
+    "difficulty": "medium",
+    "sentence": "Öğretmen yeni konuyu tahtaya yazdı."
+  },
+  {
+    "id": "he_006",
+    "error_label": "harf_ekleme",
+    "sub_type": "kelime sonuna ses ekleme",
+    "difficulty": "medium",
+    "sentence": "Kardeşim oyuncak arabayı tamir etti."
+  },
+  {
+    "id": "he_007",
+    "error_label": "harf_ekleme",
+    "sub_type": "fazladan harf ekleme",
+    "difficulty": "medium",
+    "sentence": "Sınıfta herkes sırayla cevap verdi."
+  },
+  {
+    "id": "he_008",
+    "error_label": "harf_ekleme",
+    "sub_type": "fazladan hece ekleme",
+    "difficulty": "hard",
+    "sentence": "Programı dikkatlice incelememiz gerekiyor."
+  },
+  {
+    "id": "he_009",
+    "error_label": "harf_ekleme",
+    "sub_type": "kelime sonuna ses ekleme",
+    "difficulty": "hard",
+    "sentence": "Proje sunumunu yarın sınıfta yapacağız."
+  },
+  {
+    "id": "he_010",
+    "error_label": "harf_ekleme",
+    "sub_type": "fazladan harf ekleme",
+    "difficulty": "hard",
+    "sentence": "Dışarıda yürürken temiz hava almak iyi geldi."
+  },
+  {
+    "id": "kd_001",
+    "error_label": "kelime_degistirme",
+    "sub_type": "anlamca yakın kelime",
+    "difficulty": "easy",
+    "sentence": "Annem mutfakta sıcak çorba yaptı."
+  },
+  {
+    "id": "kd_002",
+    "error_label": "kelime_degistirme",
+    "sub_type": "görsel olarak benzer kelime",
+    "difficulty": "easy",
+    "sentence": "Çocuk parkta mavi topuyla oynadı."
+  },
+  {
+    "id": "kd_003",
+    "error_label": "kelime_degistirme",
+    "sub_type": "tahmin ederek okuma",
+    "difficulty": "easy",
+    "sentence": "Kedi pencerenin önünde uyudu."
+  },
+  {
+    "id": "kd_004",
+    "error_label": "kelime_degistirme",
+    "sub_type": "anlamca yakın kelime",
+    "difficulty": "medium",
+    "sentence": "Öğrenciler sınıfta öğretmeni dikkatle dinledi."
+  },
+  {
+    "id": "kd_005",
+    "error_label": "kelime_degistirme",
+    "sub_type": "görsel olarak benzer kelime",
+    "difficulty": "medium",
+    "sentence": "Kuzenim tablette yeni bir oyun açtı."
+  },
+  {
+    "id": "kd_006",
+    "error_label": "kelime_degistirme",
+    "sub_type": "tahmin ederek okuma",
+    "difficulty": "medium",
+    "sentence": "Yağmur başlayınca şemsiyemi hemen açtım."
+  },
+  {
+    "id": "kd_007",
+    "error_label": "kelime_degistirme",
+    "sub_type": "anlamca yakın kelime",
+    "difficulty": "medium",
+    "sentence": "Yemekten sonra sofrayı birlikte topladık."
+  },
+  {
+    "id": "kd_008",
+    "error_label": "kelime_degistirme",
+    "sub_type": "görsel olarak benzer kelime",
+    "difficulty": "hard",
+    "sentence": "Şoför durağa yaklaşınca dikkatlice yavaşladı."
+  },
+  {
+    "id": "kd_009",
+    "error_label": "kelime_degistirme",
+    "sub_type": "tahmin ederek okuma",
+    "difficulty": "hard",
+    "sentence": "Öğretmen resimdeki ayrıntıları tek tek anlattı."
+  },
+  {
+    "id": "kd_010",
+    "error_label": "kelime_degistirme",
+    "sub_type": "anlamca yakın kelime",
+    "difficulty": "hard",
+    "sentence": "Arkadaşlarımla birlikte güzel bir gün geçirdim."
+  }
+]
